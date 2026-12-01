@@ -10,5 +10,5 @@ test('static policy rejects inline scripts and loads project data before the app
 test('externalized project records retain the portfolio data and render as text',()=>{
  const context={window:{}};vm.runInNewContext(fs.readFileSync(new URL('../project-data.js',import.meta.url),'utf8'),context);
  assert.ok(Array.isArray(context.window.PROJECT_DATA));assert.ok(context.window.PROJECT_DATA.length>=5);
- const script=fs.readFileSync(new URL('../script.js',import.meta.url),'utf8');assert.doesNotMatch(script,/\.innerHTML\s*=/);assert.match(script,/\.textContent\s*=\s*value/);
+ const script=fs.readFileSync(new URL('../script.js',import.meta.url),'utf8');assert.doesNotMatch(script,/\.innerHTML\s*=/);assert.match(script,/\.textContent=x/);
 });
