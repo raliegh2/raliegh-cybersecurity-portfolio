@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T18:56:52.040190+00:00",
+  "title": "Design System: Raliegh Barnett Portfolio",
+  "extensions": {
+    "sources": [
+      "portfolio.css",
+      "index.html",
+      "script.js",
+      "PRODUCT.md",
+      "../../portfolio-design-brief.md"
+    ],
+    "verification": {
+      "method": "Source extraction only",
+      "rendered": "blocked",
+      "blockedSurfaces": [
+        "CUA Chrome",
+        "in-app browser"
+      ],
+      "reviewerDisposition": "recapture",
+      "approvedComp": false,
+      "newPageScreenshots": false,
+      "visualApproval": false,
+      "shippingApproval": false
+    },
+    "imagery": {
+      "lead": "assets/images/command-deck-november.jpg",
+      "role": "Historical Command Deck interface labeled November 2026, not a portfolio screenshot",
+      "newGeneratedAssets": false,
+      "studies": "Existing supplied study evidence and PDF reports"
+    },
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Ground",
+        "tonalRamp": [
+          "oklch(15% 0.0095 93.57)",
+          "oklch(26% 0.0095 93.57)",
+          "oklch(38% 0.0095 93.57)",
+          "oklch(49% 0.0095 93.57)",
+          "oklch(61% 0.0095 93.57)",
+          "oklch(72% 0.0095 93.57)",
+          "oklch(84% 0.0095 93.57)",
+          "oklch(95% 0.0095 93.57)"
+        ],
+        "rampPurpose": "Derived preview only; not implementation tokens."
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0134 154.39)",
+          "oklch(26% 0.0134 154.39)",
+          "oklch(38% 0.0134 154.39)",
+          "oklch(49% 0.0134 154.39)",
+          "oklch(61% 0.0134 154.39)",
+          "oklch(72% 0.0134 154.39)",
+          "oklch(84% 0.0134 154.39)",
+          "oklch(95% 0.0134 154.39)"
+        ],
+        "rampPurpose": "Derived preview only; not implementation tokens."
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0182 145.27)",
+          "oklch(26% 0.0182 145.27)",
+          "oklch(38% 0.0182 145.27)",
+          "oklch(49% 0.0182 145.27)",
+          "oklch(61% 0.0182 145.27)",
+          "oklch(72% 0.0182 145.27)",
+          "oklch(84% 0.0182 145.27)",
+          "oklch(95% 0.0182 145.27)"
+        ],
+        "rampPurpose": "Derived preview only; not implementation tokens."
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Accent",
+        "tonalRamp": [
+          "oklch(15% 0.1145 38.48)",
+          "oklch(26% 0.1145 38.48)",
+          "oklch(38% 0.1145 38.48)",
+          "oklch(49% 0.1145 38.48)",
+          "oklch(61% 0.1145 38.48)",
+          "oklch(72% 0.1145 38.48)",
+          "oklch(84% 0.1145 38.48)",
+          "oklch(95% 0.1145 38.48)"
+        ],
+        "rampPurpose": "Derived preview only; not implementation tokens."
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "tonalRamp": [
+          "oklch(15% 0.0170 121.82)",
+          "oklch(26% 0.0170 121.82)",
+          "oklch(38% 0.0170 121.82)",
+          "oklch(49% 0.0170 121.82)",
+          "oklch(61% 0.0170 121.82)",
+          "oklch(72% 0.0170 121.82)",
+          "oklch(84% 0.0170 121.82)",
+          "oklch(95% 0.0170 121.82)"
+        ],
+        "rampPurpose": "Derived preview only; not implementation tokens."
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "tonalRamp": [
+          "oklch(15% 0.0140 124.56)",
+          "oklch(26% 0.0140 124.56)",
+          "oklch(38% 0.0140 124.56)",
+          "oklch(49% 0.0140 124.56)",
+          "oklch(61% 0.0140 124.56)",
+          "oklch(72% 0.0140 124.56)",
+          "oklch(84% 0.0140 124.56)",
+          "oklch(95% 0.0140 124.56)"
+        ],
+        "rampPurpose": "Derived preview only; not implementation tokens."
+      },
+      "inverse": {
+        "role": "neutral",
+        "displayName": "Inverse",
+        "tonalRamp": [
+          "oklch(15% 0.0095 93.57)",
+          "oklch(26% 0.0095 93.57)",
+          "oklch(38% 0.0095 93.57)",
+          "oklch(49% 0.0095 93.57)",
+          "oklch(61% 0.0095 93.57)",
+          "oklch(72% 0.0095 93.57)",
+          "oklch(84% 0.0095 93.57)",
+          "oklch(95% 0.0095 93.57)"
+        ],
+        "rampPurpose": "Derived preview only; not implementation tokens."
+      },
+      "dark-ground": {
+        "role": "neutral",
+        "displayName": "Dark Ground",
+        "tonalRamp": [
+          "oklch(15% 0.0149 175.03)",
+          "oklch(26% 0.0149 175.03)",
+          "oklch(38% 0.0149 175.03)",
+          "oklch(49% 0.0149 175.03)",
+          "oklch(61% 0.0149 175.03)",
+          "oklch(72% 0.0149 175.03)",
+          "oklch(84% 0.0149 175.03)",
+          "oklch(95% 0.0149 175.03)"
+        ],
+        "rampPurpose": "Derived preview only; not implementation tokens."
+      },
+      "dark-ink": {
+        "role": "neutral",
+        "displayName": "Dark Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0119 106.62)",
+          "oklch(26% 0.0119 106.62)",
+          "oklch(38% 0.0119 106.62)",
+          "oklch(49% 0.0119 106.62)",
+          "oklch(61% 0.0119 106.62)",
+          "oklch(72% 0.0119 106.62)",
+          "oklch(84% 0.0119 106.62)",
+          "oklch(95% 0.0119 106.62)"
+        ],
+        "rampPurpose": "Derived preview only; not implementation tokens."
+      },
+      "dark-muted": {
+        "role": "neutral",
+        "displayName": "Dark Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0183 148.06)",
+          "oklch(26% 0.0183 148.06)",
+          "oklch(38% 0.0183 148.06)",
+          "oklch(49% 0.0183 148.06)",
+          "oklch(61% 0.0183 148.06)",
+          "oklch(72% 0.0183 148.06)",
+          "oklch(84% 0.0183 148.06)",
+          "oklch(95% 0.0183 148.06)"
+        ],
+        "rampPurpose": "Derived preview only; not implementation tokens."
+      },
+      "dark-accent": {
+        "role": "primary",
+        "displayName": "Dark Accent",
+        "tonalRamp": [
+          "oklch(15% 0.1042 47.31)",
+          "oklch(26% 0.1042 47.31)",
+          "oklch(38% 0.1042 47.31)",
+          "oklch(49% 0.1042 47.31)",
+          "oklch(61% 0.1042 47.31)",
+          "oklch(72% 0.1042 47.31)",
+          "oklch(84% 0.1042 47.31)",
+          "oklch(95% 0.1042 47.31)"
+        ],
+        "rampPurpose": "Derived preview only; not implementation tokens."
+      },
+      "dark-line": {
+        "role": "neutral",
+        "displayName": "Dark Line",
+        "tonalRamp": [
+          "oklch(15% 0.0196 150.76)",
+          "oklch(26% 0.0196 150.76)",
+          "oklch(38% 0.0196 150.76)",
+          "oklch(49% 0.0196 150.76)",
+          "oklch(61% 0.0196 150.76)",
+          "oklch(72% 0.0196 150.76)",
+          "oklch(84% 0.0196 150.76)",
+          "oklch(95% 0.0196 150.76)"
+        ],
+        "rampPurpose": "Derived preview only; not implementation tokens."
+      },
+      "dark-panel": {
+        "role": "neutral",
+        "displayName": "Dark Panel",
+        "tonalRamp": [
+          "oklch(15% 0.0231 154.81)",
+          "oklch(26% 0.0231 154.81)",
+          "oklch(38% 0.0231 154.81)",
+          "oklch(49% 0.0231 154.81)",
+          "oklch(61% 0.0231 154.81)",
+          "oklch(72% 0.0231 154.81)",
+          "oklch(84% 0.0231 154.81)",
+          "oklch(95% 0.0231 154.81)"
+        ],
+        "rampPurpose": "Derived preview only; not implementation tokens."
+      },
+      "dark-inverse": {
+        "role": "neutral",
+        "displayName": "Dark Inverse",
+        "tonalRamp": [
+          "oklch(15% 0.0149 175.03)",
+          "oklch(26% 0.0149 175.03)",
+          "oklch(38% 0.0149 175.03)",
+          "oklch(49% 0.0149 175.03)",
+          "oklch(61% 0.0149 175.03)",
+          "oklch(72% 0.0149 175.03)",
+          "oklch(84% 0.0149 175.03)",
+          "oklch(95% 0.0149 175.03)"
+        ],
+        "rampPurpose": "Derived preview only; not implementation tokens."
+      }
+    },
+    "theme": {
+      "default": "Parchment",
+      "alternate": "Dark mineral",
+      "activation": "body.light",
+      "storageKey": "portfolio-theme",
+      "storedAlternateValue": "light",
+      "mapping": {
+        "ground": "dark-ground",
+        "ink": "dark-ink",
+        "muted": "dark-muted",
+        "accent": "dark-accent",
+        "line": "dark-line",
+        "panel": "dark-panel",
+        "inverse": "dark-inverse"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Archivo opening",
+        "purpose": "Three-line engineering statement."
+      },
+      "body": {
+        "displayName": "Archivo reading text",
+        "purpose": "All body and interface copy; Inter is not applied."
+      }
+    },
+    "shadows": [
+      {
+        "name": "historical-artifact",
+        "value": "0 16px 36px #1e2a2218",
+        "purpose": "Lead system image."
+      },
+      {
+        "name": "native-dialog",
+        "value": "0 20px 60px #0005",
+        "purpose": "Temporary details."
+      }
+    ],
+    "motion": [
+      {
+        "name": "desktop-arrival",
+        "value": "800ms cubic-bezier(.16,1,.3,1); blur(3px) and clip-path inset(0 0 8% 0) to clear",
+        "purpose": "Min-width 1000px; reduced-motion disables."
+      },
+      {
+        "name": "lead-hover",
+        "value": "filter 250ms ease; brightness(1.04)",
+        "purpose": "Lead image hover."
+      },
+      {
+        "name": "study-hover",
+        "value": "transform 350ms ease; scale(1.025)",
+        "purpose": "Study image hover."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile-max",
+        "value": "640px"
+      },
+      {
+        "name": "tablet-max",
+        "value": "950px"
+      },
+      {
+        "name": "arrival-min",
+        "value": "1000px"
+      }
+    ],
+    "focus": {
+      "value": "3px solid var(--accent); outline-offset:5px",
+      "purpose": "Interactive focus; rendered verification pending."
+    },
+    "componentStates": {
+      "theme-control": "No custom hover in source.",
+      "search": "No custom hover in source.",
+      "study-text-action": "Underlined by default; no separate hover rule."
+    }
+  },
+  "components": [
+    {
+      "name": "PDF action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Charcoal default and copper hover.",
+      "html": "<a class=\"ds-action\" href=\"#\">Open detailed PDF</a>",
+      "css": ".ds-action{display:inline-block;padding:12px 18px;background:var(--ink, #252c27);color:var(--ground, #f2f0e9);border-radius:8px;font:16px/1.65 Archivo,sans-serif;text-underline-offset:5px}.ds-action:hover{background:var(--accent, #97472d);color:var(--inverse, #f2f0e9)}.ds-action:focus-visible{outline:3px solid var(--accent, #97472d);outline-offset:5px}"
+    },
+    {
+      "name": "Theme control",
+      "kind": "button",
+      "refersTo": "theme-toggle",
+      "description": "Neutral control; source has no custom hover state.",
+      "html": "<button class=\"ds-theme\" aria-label=\"Switch color theme\">Change theme</button>",
+      "css": ".ds-theme{font:12px/1.65 Archivo,sans-serif;padding:8px 12px;background:none;color:var(--ink, #252c27);border:1px solid var(--line, #c8ccc0);border-radius:8px;cursor:pointer}.ds-theme:focus-visible{outline:3px solid var(--accent, #97472d);outline-offset:5px}"
+    },
+    {
+      "name": "Category filter",
+      "kind": "chip",
+      "refersTo": "filter",
+      "description": "Selected and hovered filters invert colors.",
+      "html": "<button class=\"ds-filter\" aria-pressed=\"true\">Network security</button>",
+      "css": ".ds-filter{font:13px/1.65 Archivo,sans-serif;border:1px solid var(--line, #c8ccc0);border-radius:8px;padding:9px 14px;color:var(--ink, #252c27);background:transparent;cursor:pointer}.ds-filter[aria-pressed=true],.ds-filter:hover{background:var(--ink, #252c27);color:var(--ground, #f2f0e9)}.ds-filter:focus-visible{outline:3px solid var(--accent, #97472d);outline-offset:5px}"
+    },
+    {
+      "name": "Study search",
+      "kind": "input",
+      "refersTo": "search",
+      "description": "Labeled search; no custom hover treatment exists in source.",
+      "html": "<label class=\"ds-search\">Search<input type=\"search\" placeholder=\"e.g., Nmap, Snort, Python\"></label>",
+      "css": ".ds-search{display:flex;gap:16px;align-items:center;font:13px/1.65 Archivo,sans-serif;color:var(--ink, #252c27)}.ds-search input{font:inherit;border:1px solid var(--line, #c8ccc0);border-radius:8px;padding:12px 16px;background:var(--ground, #f2f0e9);color:var(--ink, #252c27);min-width:0;caret-color:var(--accent, #97472d)}.ds-search input:focus-visible{outline:3px solid var(--accent, #97472d);outline-offset:5px}"
+    },
+    {
+      "name": "Header navigation",
+      "kind": "nav",
+      "refersTo": "theme-toggle",
+      "description": "Plain text navigation links.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Primary\"><a href=\"#\">Selected work</a><a href=\"#\">Security studies</a></nav>",
+      "css": ".ds-nav{display:flex;flex-wrap:wrap;gap:28px;font:14px/1.65 Archivo,sans-serif;color:var(--ink, #252c27)}.ds-nav a{color:inherit;text-decoration:none;text-underline-offset:5px}.ds-nav a:hover{text-decoration:underline}.ds-nav a:focus-visible{outline:3px solid var(--accent, #97472d);outline-offset:5px}"
+    },
+    {
+      "name": "Study summary",
+      "kind": "card",
+      "refersTo": "study-media",
+      "description": "Open summary; evidence media is omitted from this self-contained snippet.",
+      "html": "<article class=\"ds-study\"><h3>Digital Forensics Investigation</h3><p>Structured examination with documented evidence.</p><button>Project details</button></article>",
+      "css": ".ds-study{font:14px/1.65 Archivo,sans-serif;color:var(--ink, #252c27)}.ds-study h3{font-size:23px;line-height:1.22;letter-spacing:-.035em;margin:0}.ds-study p{color:var(--muted, #535c53);margin:14px 0 0}.ds-study button{font:600 13px Archivo,sans-serif;border:0;background:none;color:var(--ink, #252c27);padding:0;margin-top:20px;text-decoration:underline;text-underline-offset:5px;cursor:pointer}.ds-study button:focus-visible{outline:3px solid var(--accent, #97472d);outline-offset:5px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Evidence Portfolio",
+    "overview": "The Evidence Portfolio carries Command Deck Atlas into a public reading experience: parchment ground, charcoal typography, copper emphasis and Archivo Variable. A dated system artifact leads into asymmetric project rows and quiet evidence lists. Source, operating scope and limits stay close to the work.\n\nThis specification is extracted from index.html, portfolio.css and script.js, informed by PRODUCT.md and ../../portfolio-design-brief.md. No approved comp or new page screenshots exist for this refresh. Rendered verification is blocked: both CUA Chrome and the in-app browser are unavailable. Reviewer disposition is recapture; this document does not establish visual approval or shipping readiness.",
+    "keyCharacteristics": [
+      "Atlas-derived parchment, charcoal and copper.",
+      "Self-hosted Archivo Variable throughout.",
+      "Historical system artifact and asymmetric work rows.",
+      "Searchable security studies and native project dialogs."
+    ],
+    "rules": [
+      {
+        "name": "The Evidence Scope Rule",
+        "body": "Keep each artifact, claim and verification limit together; a historical interface capture describes that interface at its labeled date.",
+        "section": "components"
+      },
+      {
+        "name": "The Reading Surface Rule",
+        "body": "Use tonal sections and hairlines for structure; reserve shadows for the lead artifact and temporary project dialog.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do preserve the November 2026 label on the historical Command Deck artifact.",
+      "Do retain source links, operating scope and qualification limits beside projects.",
+      "Do preserve category search, live result counts, PDF access and native project dialogs.",
+      "Do recapture desktop and mobile renderings before visual approval or a shipping claim."
+    ],
+    "donts": [
+      "Don't represent the historical Command Deck image as a screenshot of this refreshed portfolio.",
+      "Don't add generated decorative artwork or fabricate project evidence, customers, metrics or qualifications.",
+      "Don't infer production security or authenticated behavior from public entry pages or local tests.",
+      "Don't replace the implemented Archivo body font with an assumed Inter pairing when extending this source."
+    ]
+  }
+}
