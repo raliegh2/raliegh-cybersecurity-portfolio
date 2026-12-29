@@ -1,3 +1,14 @@
+// Count a page load once, without a referrer, cookies, or a request body.
+if (location.origin === 'https://raliegh2.github.io' &&
+    location.pathname.startsWith('/raliegh-cybersecurity-portfolio/') &&
+    navigator.doNotTrack !== '1' && !navigator.globalPrivacyControl &&
+    !navigator.webdriver && !document.prerendering) {
+  void fetch('https://cyberdeck-portfolio-counts.church-care-hub.workers.dev/load', {
+    method: 'POST', credentials: 'omit', referrerPolicy: 'no-referrer',
+    cache: 'no-store', redirect: 'error', keepalive: true
+  }).catch(() => {});
+}
+
 const projects = window.PROJECT_DATA || [];
 const cards = [...document.querySelectorAll('.project-card')];
 const filters = [...document.querySelectorAll('.filter')];
